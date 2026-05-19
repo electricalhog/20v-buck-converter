@@ -1,0 +1,11 @@
+# Eagle backup files
+*.b#*
+*.s#*
+*.b##
+*.s##
+
+# Eagle project settings
+eagle.epf
+
+# Debug logs
+debug.log
